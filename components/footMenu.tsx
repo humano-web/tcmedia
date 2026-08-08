@@ -12,13 +12,13 @@ const FootMenu = () => {
     ];
 
     return (
-    <menu className="2xl:w-2/4 py-4">
-      <div className="grid grid-cols-2 2xl:gap-6 gap-2 content-center text-2xl 2xl:text-3xl font-bold">
+    <menu className="md:w-2/4 py-4">
+      <ul className="grid grid-cols-2 md:gap-6 gap-2 content-center text-2xl 2xl:text-3xl font-bold">
         
         {menuItems.map((item,key) => (
           <FootMenuButton key={key} name={item.name} icon={item.icon} />
         ))}
-      </div>
+      </ul>
     </menu>
     );
 }
