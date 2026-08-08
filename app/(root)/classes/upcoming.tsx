@@ -1,5 +1,5 @@
 "use client";
-import { motion } from "motion/react"
+import { motion } from "framer-motion"
 
 const Upcoming = () => {
   return (
@@ -14,17 +14,17 @@ className="2xl:flex-1 p-4 2xl:inline-flex 2xl:flex-col justify-start items-start
         </div>
       </div>
       <div className="self-stretch 2xl:flex 2xl:flex-col justify-start items-start gap-4">
-        <div className="self-stretch bg-lime-500 rounded-xl border-4 border-lime-950 shadow-[2px_2px_0px_0px_rgba(30,51,13,1.00),4px_4px_0px_0px_rgba(30,51,13,1.00)] 2xl:inline-flex justify-start items-center overflow-hidden">
+        <div className="self-stretch bg-tcgreen rounded-xl border-4 border-lime-950 shadow-[2px_2px_0px_0px_rgba(30,51,13,1.00),4px_4px_0px_0px_rgba(30,51,13,1.00)] 2xl:inline-flex justify-start items-center overflow-hidden">
           <div className="w-36 self-stretch px-6 py-4 bg-lime-950 2xl:inline-flex 2xl:flex-col justify-center items-center gap-4 overflow-hidden">
             <div className="self-stretch 2xl:flex 2xl:flex-col justify-start items-center">
-              <div className="text-center justify-center text-lime-500 2xl:text-4xl font-bold font-['Montserrat']">
+              <div className="text-center justify-center text-tcgreen 2xl:text-4xl font-bold font-['Montserrat']">
                 May
               </div>
-              <div className="self-stretch text-center justify-center text-lime-500 2xl:text-6xl font-black font-['Montserrat']">
+              <div className="self-stretch text-center justify-center text-tcgreen 2xl:text-6xl font-black font-['Montserrat']">
                 2
               </div>
             </div>
-            <div className="self-stretch text-center justify-center text-lime-500 2xl:text-base font-semibold font-['Montserrat']">
+            <div className="self-stretch text-center justify-center text-tcgreen 2xl:text-base font-semibold font-['Montserrat']">
               12:00 PM
             </div>
           </div>
@@ -80,17 +80,17 @@ className="2xl:flex-1 p-4 2xl:inline-flex 2xl:flex-col justify-start items-start
             </div>
           </div>
         </div>
-        <div className="self-stretch bg-lime-500 rounded-xl border-4 border-lime-950 shadow-[2px_2px_0px_0px_rgba(30,51,13,1.00),4px_4px_0px_0px_rgba(30,51,13,1.00)] 2xl:inline-flex justify-start items-center overflow-hidden">
+        <div className="self-stretch bg-tcgreen rounded-xl border-4 border-lime-950 shadow-[2px_2px_0px_0px_rgba(30,51,13,1.00),4px_4px_0px_0px_rgba(30,51,13,1.00)] 2xl:inline-flex justify-start items-center overflow-hidden">
           <div className="w-36 self-stretch px-6 py-4 bg-lime-950 2xl:inline-flex 2xl:flex-col justify-center items-center gap-4 overflow-hidden">
             <div className="self-stretch 2xl:flex 2xl:flex-col justify-start items-center">
-              <div className="text-center justify-center text-lime-500 2xl:text-4xl font-bold font-['Montserrat']">
+              <div className="text-center justify-center text-tcgreen 2xl:text-4xl font-bold font-['Montserrat']">
                 May
               </div>
-              <div className="self-stretch text-center justify-center text-lime-500 2xl:text-6xl font-black font-['Montserrat']">
+              <div className="self-stretch text-center justify-center text-tcgreen 2xl:text-6xl font-black font-['Montserrat']">
                 5
               </div>
             </div>
-            <div className="self-stretch text-center justify-center text-lime-500 2xl:text-base font-semibold font-['Montserrat']">
+            <div className="self-stretch text-center justify-center text-tcgreen 2xl:text-base font-semibold font-['Montserrat']">
               3:00 PM
             </div>
           </div>
@@ -145,17 +145,17 @@ className="2xl:flex-1 p-4 2xl:inline-flex 2xl:flex-col justify-start items-start
             </div>
           </div>
         </div>
-        <div className="self-stretch bg-lime-500 rounded-xl border-4 border-lime-950 shadow-[2px_2px_0px_0px_rgba(30,51,13,1.00),4px_4px_0px_0px_rgba(30,51,13,1.00)] 2xl:inline-flex justify-start items-center overflow-hidden">
+        <div className="self-stretch bg-tcgreen rounded-xl border-4 border-lime-950 shadow-[2px_2px_0px_0px_rgba(30,51,13,1.00),4px_4px_0px_0px_rgba(30,51,13,1.00)] 2xl:inline-flex justify-start items-center overflow-hidden">
           <div className="w-36 self-stretch px-6 py-4 bg-lime-950 2xl:inline-flex 2xl:flex-col justify-center items-center gap-4 overflow-hidden">
             <div className="self-stretch 2xl:flex 2xl:flex-col justify-start items-center">
-              <div className="text-center justify-center text-lime-500 2xl:text-4xl font-bold font-['Montserrat']">
+              <div className="text-center justify-center text-tcgreen 2xl:text-4xl font-bold font-['Montserrat']">
                 May
               </div>
-              <div className="self-stretch text-center justify-center text-lime-500 2xl:text-6xl font-black font-['Montserrat']">
+              <div className="self-stretch text-center justify-center text-tcgreen 2xl:text-6xl font-black font-['Montserrat']">
                 8
               </div>
             </div>
-            <div className="self-stretch text-center justify-center text-lime-500 2xl:text-base font-semibold font-['Montserrat']">
+            <div className="self-stretch text-center justify-center text-tcgreen 2xl:text-base font-semibold font-['Montserrat']">
               10:00 AM
             </div>
           </div>
@@ -210,17 +210,17 @@ className="2xl:flex-1 p-4 2xl:inline-flex 2xl:flex-col justify-start items-start
             </div>
           </div>
         </div>
-        <div className="self-stretch bg-lime-500 rounded-xl border-4 border-lime-950 shadow-[2px_2px_0px_0px_rgba(30,51,13,1.00),4px_4px_0px_0px_rgba(30,51,13,1.00)] 2xl:inline-flex justify-start items-center overflow-hidden">
+        <div className="self-stretch bg-tcgreen rounded-xl border-4 border-lime-950 shadow-[2px_2px_0px_0px_rgba(30,51,13,1.00),4px_4px_0px_0px_rgba(30,51,13,1.00)] 2xl:inline-flex justify-start items-center overflow-hidden">
           <div className="w-36 self-stretch px-6 py-4 bg-lime-950 2xl:inline-flex 2xl:flex-col justify-center items-center gap-4 overflow-hidden">
             <div className="self-stretch 2xl:flex 2xl:flex-col justify-start items-center">
-              <div className="text-center justify-center text-lime-500 2xl:text-4xl font-bold font-['Montserrat']">
+              <div className="text-center justify-center text-tcgreen 2xl:text-4xl font-bold font-['Montserrat']">
                 May
               </div>
-              <div className="self-stretch text-center justify-center text-lime-500 2xl:text-6xl font-black font-['Montserrat']">
+              <div className="self-stretch text-center justify-center text-tcgreen 2xl:text-6xl font-black font-['Montserrat']">
                 12
               </div>
             </div>
-            <div className="self-stretch text-center justify-center text-lime-500 2xl:text-base font-semibold font-['Montserrat']">
+            <div className="self-stretch text-center justify-center text-tcgreen 2xl:text-base font-semibold font-['Montserrat']">
               1:00 PM
             </div>
           </div>
@@ -275,17 +275,17 @@ className="2xl:flex-1 p-4 2xl:inline-flex 2xl:flex-col justify-start items-start
             </div>
           </div>
         </div>
-        <div className="self-stretch bg-lime-500 rounded-xl border-4 border-lime-950 shadow-[2px_2px_0px_0px_rgba(30,51,13,1.00),4px_4px_0px_0px_rgba(30,51,13,1.00)] 2xl:inline-flex justify-start items-center overflow-hidden">
+        <div className="self-stretch bg-tcgreen rounded-xl border-4 border-lime-950 shadow-[2px_2px_0px_0px_rgba(30,51,13,1.00),4px_4px_0px_0px_rgba(30,51,13,1.00)] 2xl:inline-flex justify-start items-center overflow-hidden">
           <div className="w-36 self-stretch px-6 py-4 bg-lime-950 2xl:inline-flex 2xl:flex-col justify-center items-center gap-4 overflow-hidden">
             <div className="self-stretch 2xl:flex 2xl:flex-col justify-start items-center">
-              <div className="text-center justify-center text-lime-500 2xl:text-4xl font-bold font-['Montserrat']">
+              <div className="text-center justify-center text-tcgreen 2xl:text-4xl font-bold font-['Montserrat']">
                 May
               </div>
-              <div className="self-stretch text-center justify-center text-lime-500 2xl:text-6xl font-black font-['Montserrat']">
+              <div className="self-stretch text-center justify-center text-tcgreen 2xl:text-6xl font-black font-['Montserrat']">
                 15
               </div>
             </div>
-            <div className="self-stretch text-center justify-center text-lime-500 2xl:text-base font-semibold font-['Montserrat']">
+            <div className="self-stretch text-center justify-center text-tcgreen 2xl:text-base font-semibold font-['Montserrat']">
               4:00 PM
             </div>
           </div>
@@ -340,17 +340,17 @@ className="2xl:flex-1 p-4 2xl:inline-flex 2xl:flex-col justify-start items-start
             </div>
           </div>
         </div>
-        <div className="self-stretch bg-lime-500 rounded-xl border-4 border-lime-950 shadow-[2px_2px_0px_0px_rgba(30,51,13,1.00),4px_4px_0px_0px_rgba(30,51,13,1.00)] 2xl:inline-flex justify-start items-center overflow-hidden">
+        <div className="self-stretch bg-tcgreen rounded-xl border-4 border-lime-950 shadow-[2px_2px_0px_0px_rgba(30,51,13,1.00),4px_4px_0px_0px_rgba(30,51,13,1.00)] 2xl:inline-flex justify-start items-center overflow-hidden">
           <div className="w-36 self-stretch px-6 py-4 bg-lime-950 2xl:inline-flex 2xl:flex-col justify-center items-center gap-4 overflow-hidden">
             <div className="self-stretch 2xl:flex 2xl:flex-col justify-start items-center">
-              <div className="text-center justify-center text-lime-500 2xl:text-4xl font-bold font-['Montserrat']">
+              <div className="text-center justify-center text-tcgreen 2xl:text-4xl font-bold font-['Montserrat']">
                 May
               </div>
-              <div className="self-stretch text-center justify-center text-lime-500 2xl:text-6xl font-black font-['Montserrat']">
+              <div className="self-stretch text-center justify-center text-tcgreen 2xl:text-6xl font-black font-['Montserrat']">
                 18
               </div>
             </div>
-            <div className="self-stretch text-center justify-center text-lime-500 2xl:text-base font-semibold font-['Montserrat']">
+            <div className="self-stretch text-center justify-center text-tcgreen 2xl:text-base font-semibold font-['Montserrat']">
               11:00 AM
             </div>
           </div>
@@ -405,17 +405,17 @@ className="2xl:flex-1 p-4 2xl:inline-flex 2xl:flex-col justify-start items-start
             </div>
           </div>
         </div>
-        <div className="self-stretch bg-lime-500 rounded-xl border-4 border-lime-950 shadow-[2px_2px_0px_0px_rgba(30,51,13,1.00),4px_4px_0px_0px_rgba(30,51,13,1.00)] 2xl:inline-flex justify-start items-center overflow-hidden">
+        <div className="self-stretch bg-tcgreen rounded-xl border-4 border-lime-950 shadow-[2px_2px_0px_0px_rgba(30,51,13,1.00),4px_4px_0px_0px_rgba(30,51,13,1.00)] 2xl:inline-flex justify-start items-center overflow-hidden">
           <div className="w-36 self-stretch px-6 py-4 bg-lime-950 2xl:inline-flex 2xl:flex-col justify-center items-center gap-4 overflow-hidden">
             <div className="self-stretch 2xl:flex 2xl:flex-col justify-start items-center">
-              <div className="text-center justify-center text-lime-500 2xl:text-4xl font-bold font-['Montserrat']">
+              <div className="text-center justify-center text-tcgreen 2xl:text-4xl font-bold font-['Montserrat']">
                 May
               </div>
-              <div className="self-stretch text-center justify-center text-lime-500 2xl:text-6xl font-black font-['Montserrat']">
+              <div className="self-stretch text-center justify-center text-tcgreen 2xl:text-6xl font-black font-['Montserrat']">
                 22
               </div>
             </div>
-            <div className="self-stretch text-center justify-center text-lime-500 2xl:text-base font-semibold font-['Montserrat']">
+            <div className="self-stretch text-center justify-center text-tcgreen 2xl:text-base font-semibold font-['Montserrat']">
               2:00 PM
             </div>
           </div>

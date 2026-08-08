@@ -8,14 +8,18 @@ type MenuButtonProps = {
 const MenuButton = ({ name, icon }: MenuButtonProps) => {
   return (
     <Link href={`/${name.toLowerCase()}`}>
-      <div className="relative 2xl:flex h-8 w-full min-w-28 justify-center items-center sm:h-9 sm:min-w-32 lg:w-36">
-        <div
-          className="absolute left-0 top-0 w-full rounded-full bg-tcgreen px-2 transition-all duration-100 hover:-left-1 hover:-top-1 short-shadow-green-dark border-4 border-tcgreen-dark 2xl:flex justify-start items-center gap-1 group overflow-hidden"
+      <div
+        className="relative items-center justify-center w-full h-8 md:flex lg:w-36 min-w-32 sm:h-9"
       >
-        <div className="justify-start text-sm 2xl:text-lg text-tcgreen-dark font-bold font-['Montserrat'] tracking-tighter">
-          {name}
+        <div
+          className="absolute items-center justify-start w-full gap-1 px-2 overflow-hidden transition-all duration-100 border-4 rounded-full hover:top-0 -top-1 hover:left-0 -left-1 md:flex border-tcgreen-dark dark:border-tcgreen bg-tcgreen dark:bg-tcgreen-dark short-shadow-green-dark group dark:short-shadow-green"
+        >
+          <div
+            className="justify-start font-['Montserrat'] font-bold text-sm md:text-lg tracking-tighter text-tcgreen-dark dark:text-tcgreen"
+          >
+            {name}
+          </div>
         </div>
-      </div>
       </div>
     </Link>
   );
