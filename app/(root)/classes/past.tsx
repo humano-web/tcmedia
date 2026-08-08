@@ -7,7 +7,7 @@ const Past = () => {
         </div>
       </div>
       <div className="self-stretch 2xl:inline-flex justify-start items-start gap-5 2xl:flex-wrap content-start">
-        <div className="size-96 rounded-xl shadow-[4px_4px_0px_0px_rgba(113,191,47,1.00),6px_6px_0px_0px_rgba(113,191,47,1.00)] outline-2 outline-offset-[-2px] outline-lime-500 2xl:inline-flex 2xl:flex-col justify-start items-start overflow-hidden">
+        <div className="size-96 rounded-xl shadow-[4px_4px_0px_0px_rgba(113,191,47,1.00),6px_6px_0px_0px_rgba(113,191,47,1.00)] outline-2 outline-offset-[-2px] outline-tcgreen 2xl:inline-flex 2xl:flex-col justify-start items-start overflow-hidden">
           <div className="self-stretch 2xl:flex-1 p-6 bg-gray-900/75 2xl:flex 2xl:flex-col justify-start items-start gap-2.5 overflow-hidden">
             <div className="self-stretch 2xl:flex 2xl:flex-col justify-start items-start gap-0.5">
               <div className="self-stretch justify-center text-white 2xl:text-5xl font-medium font-['Geist']">
@@ -22,7 +22,7 @@ const Past = () => {
             </div>
           </div>
         </div>
-        <div className="size-96 rounded-xl shadow-[4px_4px_0px_0px_rgba(113,191,47,1.00),6px_6px_0px_0px_rgba(113,191,47,1.00)] outline-2 outline-offset-[-2px] outline-lime-500 2xl:inline-flex 2xl:flex-col justify-start items-start overflow-hidden">
+        <div className="size-96 rounded-xl shadow-[4px_4px_0px_0px_rgba(113,191,47,1.00),6px_6px_0px_0px_rgba(113,191,47,1.00)] outline-2 outline-offset-[-2px] outline-tcgreen 2xl:inline-flex 2xl:flex-col justify-start items-start overflow-hidden">
           <div className="self-stretch 2xl:flex-1 p-6 bg-gray-900/75 2xl:flex 2xl:flex-col justify-start items-start gap-2.5 overflow-hidden">
             <div className="self-stretch 2xl:flex 2xl:flex-col justify-start items-start gap-0.5">
               <div className="self-stretch justify-center text-white 2xl:text-5xl font-medium font-['Geist']">
@@ -37,7 +37,7 @@ const Past = () => {
             </div>
           </div>
         </div>
-        <div className="size-96 rounded-xl shadow-[4px_4px_0px_0px_rgba(113,191,47,1.00),6px_6px_0px_0px_rgba(113,191,47,1.00)] outline-2 outline-offset-[-2px] outline-lime-500 2xl:inline-flex 2xl:flex-col justify-start items-start overflow-hidden">
+        <div className="size-96 rounded-xl shadow-[4px_4px_0px_0px_rgba(113,191,47,1.00),6px_6px_0px_0px_rgba(113,191,47,1.00)] outline-2 outline-offset-[-2px] outline-tcgreen 2xl:inline-flex 2xl:flex-col justify-start items-start overflow-hidden">
           <div className="self-stretch 2xl:flex-1 p-6 bg-gray-900/75 2xl:flex 2xl:flex-col justify-start items-start gap-2.5 overflow-hidden">
             <div className="self-stretch 2xl:flex 2xl:flex-col justify-start items-start gap-0.5">
               <div className="self-stretch justify-center text-white 2xl:text-5xl font-medium font-['Geist']">
@@ -52,7 +52,7 @@ const Past = () => {
             </div>
           </div>
         </div>
-        <div className="size-96 rounded-xl shadow-[4px_4px_0px_0px_rgba(113,191,47,1.00),6px_6px_0px_0px_rgba(113,191,47,1.00)] outline-2 outline-offset-[-2px] outline-lime-500 2xl:inline-flex 2xl:flex-col justify-start items-start overflow-hidden">
+        <div className="size-96 rounded-xl shadow-[4px_4px_0px_0px_rgba(113,191,47,1.00),6px_6px_0px_0px_rgba(113,191,47,1.00)] outline-2 outline-offset-[-2px] outline-tcgreen 2xl:inline-flex 2xl:flex-col justify-start items-start overflow-hidden">
           <div className="self-stretch 2xl:flex-1 p-6 bg-gray-900/75 2xl:flex 2xl:flex-col justify-start items-start gap-2.5 overflow-hidden">
             <div className="self-stretch 2xl:flex 2xl:flex-col justify-start items-start gap-0.5">
               <div className="self-stretch justify-center text-white 2xl:text-5xl font-medium font-['Geist']">
@@ -67,7 +67,7 @@ const Past = () => {
             </div>
           </div>
         </div>
-        <div className="size-96 rounded-xl shadow-[4px_4px_0px_0px_rgba(113,191,47,1.00),6px_6px_0px_0px_rgba(113,191,47,1.00)] outline-2 outline-offset-[-2px] outline-lime-500 2xl:inline-flex 2xl:flex-col justify-start items-start overflow-hidden">
+        <div className="size-96 rounded-xl shadow-[4px_4px_0px_0px_rgba(113,191,47,1.00),6px_6px_0px_0px_rgba(113,191,47,1.00)] outline-2 outline-offset-[-2px] outline-tcgreen 2xl:inline-flex 2xl:flex-col justify-start items-start overflow-hidden">
           <div className="self-stretch 2xl:flex-1 p-6 bg-gray-900/75 2xl:flex 2xl:flex-col justify-start items-start gap-2.5 overflow-hidden">
             <div className="self-stretch 2xl:flex 2xl:flex-col justify-start items-start gap-0.5">
               <div className="self-stretch justify-center text-white 2xl:text-5xl font-medium font-['Geist']">
@@ -82,7 +82,7 @@ const Past = () => {
             </div>
           </div>
         </div>
-        <div className="size-96 rounded-xl shadow-[4px_4px_0px_0px_rgba(113,191,47,1.00),6px_6px_0px_0px_rgba(113,191,47,1.00)] outline-2 outline-offset-[-2px] outline-lime-500 2xl:inline-flex 2xl:flex-col justify-start items-start overflow-hidden">
+        <div className="size-96 rounded-xl shadow-[4px_4px_0px_0px_rgba(113,191,47,1.00),6px_6px_0px_0px_rgba(113,191,47,1.00)] outline-2 outline-offset-[-2px] outline-tcgreen 2xl:inline-flex 2xl:flex-col justify-start items-start overflow-hidden">
           <div className="self-stretch 2xl:flex-1 p-6 bg-gray-900/75 2xl:flex 2xl:flex-col justify-start items-start gap-2.5 overflow-hidden">
             <div className="self-stretch 2xl:flex 2xl:flex-col justify-start items-start gap-0.5">
               <div className="self-stretch justify-center text-white 2xl:text-5xl font-medium font-['Geist']">
@@ -97,7 +97,7 @@ const Past = () => {
             </div>
           </div>
         </div>
-        <div className="size-96 rounded-xl shadow-[4px_4px_0px_0px_rgba(113,191,47,1.00),6px_6px_0px_0px_rgba(113,191,47,1.00)] outline-2 outline-offset-[-2px] outline-lime-500 2xl:inline-flex 2xl:flex-col justify-start items-start overflow-hidden">
+        <div className="size-96 rounded-xl shadow-[4px_4px_0px_0px_rgba(113,191,47,1.00),6px_6px_0px_0px_rgba(113,191,47,1.00)] outline-2 outline-offset-[-2px] outline-tcgreen 2xl:inline-flex 2xl:flex-col justify-start items-start overflow-hidden">
           <div className="self-stretch 2xl:flex-1 p-6 bg-gray-900/75 2xl:flex 2xl:flex-col justify-start items-start gap-2.5 overflow-hidden">
             <div className="self-stretch 2xl:flex 2xl:flex-col justify-start items-start gap-0.5">
               <div className="self-stretch justify-center text-white 2xl:text-5xl font-medium font-['Geist']">
@@ -112,7 +112,7 @@ const Past = () => {
             </div>
           </div>
         </div>
-        <div className="size-96 rounded-xl shadow-[4px_4px_0px_0px_rgba(113,191,47,1.00),6px_6px_0px_0px_rgba(113,191,47,1.00)] outline-2 outline-offset-[-2px] outline-lime-500 2xl:inline-flex 2xl:flex-col justify-start items-start overflow-hidden">
+        <div className="size-96 rounded-xl shadow-[4px_4px_0px_0px_rgba(113,191,47,1.00),6px_6px_0px_0px_rgba(113,191,47,1.00)] outline-2 outline-offset-[-2px] outline-tcgreen 2xl:inline-flex 2xl:flex-col justify-start items-start overflow-hidden">
           <div className="self-stretch 2xl:flex-1 p-6 bg-gray-900/75 2xl:flex 2xl:flex-col justify-start items-start gap-2.5 overflow-hidden">
             <div className="self-stretch 2xl:flex 2xl:flex-col justify-start items-start gap-0.5">
               <div className="self-stretch justify-center text-white 2xl:text-5xl font-medium font-['Geist']">
@@ -127,7 +127,7 @@ const Past = () => {
             </div>
           </div>
         </div>
-        <div className="size-96 rounded-xl shadow-[4px_4px_0px_0px_rgba(113,191,47,1.00),6px_6px_0px_0px_rgba(113,191,47,1.00)] outline-2 outline-offset-[-2px] outline-lime-500 2xl:inline-flex 2xl:flex-col justify-start items-start overflow-hidden">
+        <div className="size-96 rounded-xl shadow-[4px_4px_0px_0px_rgba(113,191,47,1.00),6px_6px_0px_0px_rgba(113,191,47,1.00)] outline-2 outline-offset-[-2px] outline-tcgreen 2xl:inline-flex 2xl:flex-col justify-start items-start overflow-hidden">
           <div className="self-stretch 2xl:flex-1 p-6 bg-gray-900/75 2xl:flex 2xl:flex-col justify-start items-start gap-2.5 overflow-hidden">
             <div className="self-stretch 2xl:flex 2xl:flex-col justify-start items-start gap-0.5">
               <div className="self-stretch justify-center text-white 2xl:text-5xl font-medium font-['Geist']">
@@ -142,7 +142,7 @@ const Past = () => {
             </div>
           </div>
         </div>
-        <div className="size-96 rounded-xl shadow-[4px_4px_0px_0px_rgba(113,191,47,1.00),6px_6px_0px_0px_rgba(113,191,47,1.00)] outline-2 outline-offset-[-2px] outline-lime-500 2xl:inline-flex 2xl:flex-col justify-start items-start overflow-hidden">
+        <div className="size-96 rounded-xl shadow-[4px_4px_0px_0px_rgba(113,191,47,1.00),6px_6px_0px_0px_rgba(113,191,47,1.00)] outline-2 outline-offset-[-2px] outline-tcgreen 2xl:inline-flex 2xl:flex-col justify-start items-start overflow-hidden">
           <div className="self-stretch 2xl:flex-1 p-6 bg-gray-900/75 2xl:flex 2xl:flex-col justify-start items-start gap-2.5 overflow-hidden">
             <div className="self-stretch 2xl:flex 2xl:flex-col justify-start items-start gap-0.5">
               <div className="self-stretch justify-center text-white 2xl:text-5xl font-medium font-['Geist']">
