@@ -1,5 +1,7 @@
 @import "tailwindcss";
 
+@custom-variant dark (&:where(.dark, .dark *));
+
 @theme {
   --color-tcteal: #1ebdbd;
   --color-tcgreen: #71bf2f;
@@ -7,22 +9,321 @@
   --color-tcgreen-dark: #112700;
   --color-tcteal-light: #defffe;
   --color-tcgreen-light: #d3ffba;
+  --long-shadow-teal: 0px 0px 0px var(--color-tcteal),
+    0px 0px 0px var(--color-tcteal),
+    1px 1px 0px var(--color-tcteal),
+    2px 2px 0px var(--color-tcteal),
+    3px 3px 0px var(--color-tcteal),
+    4px 4px 0px var(--color-tcteal),
+    6px 6px 0px var(--color-tcteal),
+    8px 8px 0px var(--color-tcteal),
+    10px 10px 0px var(--color-tcteal),
+    12px 12px 0px var(--color-tcteal);
+  --long-shadow-teal-dark: 0px 0px 0px var(--color-tcteal-dark),
+    0px 0px 0px var(--color-tcteal-dark),
+    1px 1px 0px var(--color-tcteal-dark),
+    2px 2px 0px var(--color-tcteal-dark),
+    3px 3px 0px var(--color-tcteal-dark),
+    4px 4px 0px var(--color-tcteal-dark),
+    6px 6px 0px var(--color-tcteal-dark),
+    8px 8px 0px var(--color-tcteal-dark),
+    10px 10px 0px var(--color-tcteal-dark),
+    12px 12px 0px var(--color-tcteal-dark);
+    --long-shadow-teal-light: 0px 0px 0px var(--color-tcteal-light),
+      0px 0px 0px var(--color-tcteal-light),
+      1px 1px 0px var(--color-tcteal-light),
+      2px 2px 0px var(--color-tcteal-light),
+      3px 3px 0px var(--color-tcteal-light),
+      4px 4px 0px var(--color-tcteal-light),
+      6px 6px 0px var(--color-tcteal-light),
+      8px 8px 0px var(--color-tcteal-light),
+      10px 10px 0px var(--color-tcteal-light),
+      12px 12px 0px var(--color-tcteal-light);
+  --long-shadow-green: 0px 0px 0px var(--color-tcgreen),
+    0px 0px 0px var(--color-tcgreen),
+    1px 1px 0px var(--color-tcgreen),
+    2px 2px 0px var(--color-tcgreen),
+    3px 3px 0px var(--color-tcgreen),
+    4px 4px 0px var(--color-tcgreen),
+    6px 6px 0px var(--color-tcgreen),
+    8px 8px 0px var(--color-tcgreen),
+    10px 10px 0px var(--color-tcgreen),
+    12px 12px 0px var(--color-tcgreen);
+
+  --long-shadow-green-dark: 0px 0px 0px var(--color-tcgreen-dark),
+    0px 0px 0px var(--color-tcgreen-dark),
+    1px 1px 0px var(--color-tcgreen-dark),
+    2px 2px 0px var(--color-tcgreen-dark),
+    3px 3px 0px var(--color-tcgreen-dark),
+    4px 4px 0px var(--color-tcgreen-dark),
+    6px 6px 0px var(--color-tcgreen-dark),
+    8px 8px 0px var(--color-tcgreen-dark),
+    10px 10px 0px var(--color-tcgreen-dark),
+    12px 12px 0px var(--color-tcgreen-dark);
+
+  --long-shadow-teal-text: 0px 0px 0px var(--color-tcteal),
+    0px 0px 0px var(--color-tcteal),
+    1px 1px 0px var(--color-tcteal),
+    2px 2px 0px var(--color-tcteal),
+    3px 3px 0px var(--color-tcteal),
+    4px 4px 0px var(--color-tcteal),
+    6px 6px 0px var(--color-tcteal),
+    8px 8px 0px var(--color-tcteal),
+    10px 10px 0px var(--color-tcteal),
+    12px 12px 0px var(--color-tcteal);
+
+  --long-shadow-teal-dark-text: 0px 0px 0px var(--color-tcteal-dark),
+    0px 0px 0px var(--color-tcteal-dark),
+    1px 1px 0px var(--color-tcteal-dark),
+    2px 2px 0px var(--color-tcteal-dark),
+    3px 3px 0px var(--color-tcteal-dark),
+    4px 4px 0px var(--color-tcteal-dark),
+    6px 6px 0px var(--color-tcteal-dark),
+    8px 8px 0px var(--color-tcteal-dark),
+    10px 10px 0px var(--color-tcteal-dark),
+    12px 12px 0px var(--color-tcteal-dark);
+
+    --long-shadow-light-green: 0px 0px 0px var(--color-tcgreen-light),0px 0px 0px var(--color-tcgreen-light),
+      0px 0px 0px var(--color-tcgreen-light),
+      1px 1px 0px var(--color-tcgreen-light),
+      2px 2px 0px var(--color-tcgreen-light),
+      3px 3px 0px var(--color-tcgreen-light),
+      4px 4px 0px var(--color-tcgreen-light),
+      6px 6px 0px var(--color-tcgreen-light),
+      8px 8px 0px var(--color-tcgreen-light),
+      10px 10px 0px var(--color-tcgreen-light),
+      12px 12px 0px var(--color-tcgreen-light);
+  
+
+  --long-shadow-light-teal :
+    0px 0px 0px var(--color-tcteal-light),
+      0px 0px 0px var(--color-tcteal-light),
+      1px 1px 0px var(--color-tcteal-light),
+      2px 2px 0px var(--color-tcteal-light),
+      3px 3px 0px var(--color-tcteal-light),
+      4px 4px 0px var(--color-tcteal-light),
+      6px 6px 0px var(--color-tcteal-light),
+      8px 8px 0px var(--color-tcteal-light),
+      10px 10px 0px var(--color-tcteal-light),
+      12px 12px 0px var(--color-tcteal-light);
+
+      --long-shadow-dark-teal-text: 0px 0px 0px var(--color-tcteal-dark),
+      0px 0px 0px var(--color-tcteal-dark),
+      1px 1px 0px var(--color-tcteal-dark),
+      2px 2px 0px var(--color-tcteal-dark),
+      3px 3px 0px var(--color-tcteal-dark),
+      4px 4px 0px var(--color-tcteal-dark),
+      5px 5px 0px var(--color-tcteal-dark),
+      6px 6px 0px var(--color-tcteal-dark),
+      7px 7px 0px var(--color-tcteal-dark),
+      8px 8px 0px var(--color-tcteal-dark),
+      9px 9px 0px var(--color-tcteal-dark),
+      10px 10px 0px var(--color-tcteal-dark),
+      11px 11px 0px var(--color-tcteal-dark),
+      12px 12px 0px var(--color-tcteal-dark);
+
+    --short-shadow-green-dark: 0px 0px 0px var(--color-tcgreen-dark),
+    0px 0px 0px var(--color-tcgreen-dark),
+    1px 1px 0px var(--color-tcgreen-dark),
+    2px 2px 0px var(--color-tcgreen-dark),
+    3px 3px 0px var(--color-tcgreen-dark),
+    4px 4px 0px var(--color-tcgreen-dark),
+    6px 6px 0px var(--color-tcgreen-dark);
+
+    --short-shadow-green: 0px 0px 0px var(--color-tcgreen),
+    0px 0px 0px var(--color-tcgreen),
+    1px 1px 0px var(--color-tcgreen),
+    2px 2px 0px var(--color-tcgreen),
+    3px 3px 0px var(--color-tcgreen),
+    4px 4px 0px var(--color-tcgreen),
+    6px 6px 0px var(--color-tcgreen);
+
 }
 
+@utility long-shadow-green {
+  box-shadow: var(--long-shadow-green);
+}
+
+@utility long-shadow-green-text {
+  text-shadow: var(--long-shadow-green);
+}
+
+@utility long-shadow-dark-green-text {
+  text-shadow: var(--long-shadow-green-dark);
+}
+
+@utility long-shadow-dark-green {
+  box-shadow: var(--long-shadow-green-dark);
+}
+
+@utility long-shadow-light-green {
+  box-shadow: var(--long-shadow-light-green);
+}
+
+@utility long-shadow-light-teal {
+  box-shadow: var(--long-shadow-light-teal);
+}
+
+@utility long-shadow-teal-text {
+  text-shadow: var(--long-shadow-teal);
+}
+
+@utility long-shadow-dark-teal-text {
+  text-shadow: var(--long-shadow-dark-teal-text);
+}
+
+@utility short-shadow-teal-dark {
+  box-shadow: 0px 0px 0px var(--color-tcteal-dark),
+    0px 0px 0px var(--color-tcteal-dark),
+    1px 1px 0px var(--color-tcteal-dark),
+    2px 2px 0px var(--color-tcteal-dark),
+    3px 3px 0px var(--color-tcteal-dark),
+    4px 4px 0px var(--color-tcteal-dark),
+    6px 6px 0px var(--color-tcteal-dark);
+}
+
+.short-shadow-teal-dark:hover {
+  box-shadow: 0px 0px 0px var(--color-tcteal-dark),
+    0px 0px 0px var(--color-tcteal-dark),
+    0px 0px 0px var(--color-tcteal-dark),
+    0px 0px 0px var(--color-tcteal-dark),
+    0px 0px 0px var(--color-tcteal-dark),
+    0px 0px 0px var(--color-tcteal-dark),
+    0px 0px 0px var(--color-tcteal-dark);
+}
+
+@utility short-shadow-green-dark {
+  box-shadow: var(--short-shadow-green-dark);
+}
+
+@utility shadow-green-dark {
+  box-shadow: var(--shadow-green-dark);
+}
+
+@utility short-shadow-green {
+  box-shadow: var(--short-shadow-green);
+}
+
+@utility shadow-green-light {
+  box-shadow: var(--shadow-green-light);
+}
+
+.shadow-green-dark:hover {
+  box-shadow: 0px 0px 0px var(--color-tcgreen-dark),
+    0px 0px 0px var(--color-tcgreen-dark),
+    0px 0px 0px var(--color-tcgreen-dark),
+    0px 0px 0px var(--color-tcgreen-dark),
+    0px 0px 0px var(--color-tcgreen-dark),
+    0px 0px 0px var(--color-tcgreen-dark),
+    0px 0px 0px var(--color-tcgreen-dark),
+    0px 0px 0px var(--color-tcgreen-dark);
+}
+
+.short-shadow-green-dark:hover {
+  box-shadow: 0px 0px 0px var(--color-tcgreen-dark),
+    0px 0px 0px var(--color-tcgreen-dark),
+    0px 0px 0px var(--color-tcgreen-dark),
+    0px 0px 0px var(--color-tcgreen-dark),
+    0px 0px 0px var(--color-tcgreen-dark),
+    0px 0px 0px var(--color-tcgreen-dark),
+    0px 0px 0px var(--color-tcgreen-dark),
+    0px 0px 0px var(--color-tcgreen-dark);
+}
+
+.shadow-green-dark:hover {
+  box-shadow: 0px 0px 0px var(--color-tcgreen-dark),
+    0px 0px 0px var(--color-tcgreen-dark),
+    0px 0px 0px var(--color-tcgreen-dark),
+    0px 0px 0px var(--color-tcgreen-dark),
+    0px 0px 0px var(--color-tcgreen-dark),
+    0px 0px 0px var(--color-tcgreen-dark),
+    0px 0px 0px var(--color-tcgreen-dark),
+    0px 0px 0px var(--color-tcgreen-dark);
+}
+
+.shadow-green-dark.footer:hover {
+  box-shadow: var(--short-shadow-green-dark);
+}
+
+.shadow-green-light.footer:hover {
+  box-shadow: var(--shadow-green-light);
+}
+
+@utility shadow-green-dark {
+  box-shadow: 0px 0px 0px var(--color-tcgreen-dark),
+    0px 0px 0px var(--color-tcgreen-dark),
+    1px 1px 0px var(--color-tcgreen-dark),
+    2px 2px 0px var(--color-tcgreen-dark),
+    3px 3px 0px var(--color-tcgreen-dark),
+    4px 4px 0px var(--color-tcgreen-dark),
+    6px 6px 0px var(--color-tcgreen-dark);
+}
+
+@utility shadow-green {
+  box-shadow: 0px 0px 0px var(--color-tcgreen),
+    0px 0px 0px var(--color-tcgreen),
+    1px 1px 0px var(--color-tcgreen),
+    2px 2px 0px var(--color-tcgreen),
+    3px 3px 0px var(--color-tcgreen),
+    4px 4px 0px var(--color-tcgreen),
+    6px 6px 0px var(--color-tcgreen);
+}
+
+@utility shadow-green-light {
+  box-shadow: 0px 0px 0px var(--color-tcgreen-light),
+    0px 0px 0px var(--color-tcgreen-light),
+    1px 1px 0px var(--color-tcgreen-light),
+    2px 2px 0px var(--color-tcgreen-light),
+    3px 3px 0px var(--color-tcgreen-light),
+    4px 4px 0px var(--color-tcgreen-light),
+    6px 6px 0px var(--color-tcgreen-light);
+}
+
+@utility long-shadow-teal {
+  box-shadow: var(--long-shadow-teal);
+}
+
+@utility long-shadow-teal-light {
+  box-shadow: var(--long-shadow-teal-light);
+}
+
+@utility long-shadow-green-dark {
+  box-shadow: var(--long-shadow-green-dark);
+}
+
+@utility long-shadow-teal-dark {
+  box-shadow: var(--long-shadow-teal-dark);
+}
+
+@utility gradient-background {
+  background: linear-gradient(270deg, #112700, #71bf2f, #d3ffba, #defffe, #1ebdbd, #002828);
+  background-size: 1200% 1200% !important;
+  animation: gradient-animation 90s ease infinite;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+@utility gradient-background-dark {
+  background: linear-gradient(270deg, #020707, #0a1f1f, #173321, #0f3f3f, #0a1b1b, #040d0d);
+  background-size: 1200% 1200% !important;
+  animation: gradient-animation 90s ease infinite;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+
 :root {
-  --background: #ffffff;
+  --background: #e9f8f8;
   --foreground: #171717;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html.dark {
+  --background: #081414;
+  --foreground: #e9f8f8;
 }
 
 body {
-  background: var(--background);
+  background-color: var(--background);
   color: var(--foreground);
   font-family: var(--font-montserrat), sans-serif;
 }
@@ -36,131 +337,17 @@ body {
   font-size: 15em;
 }
 
-.long-shadow-green {
-  box-shadow: 0px 0px 0px var(--color-tcgreen),
-    0px 0px 0px var(--color-tcgreen),
-    1px 1px 0px var(--color-tcgreen),
-    2px 2px 0px var(--color-tcgreen),
-    3px 3px 0px var(--color-tcgreen),
-    4px 4px 0px var(--color-tcgreen),
-    6px 6px 0px var(--color-tcgreen),
-    8px 8px 0px var(--color-tcgreen),
-    10px 10px 0px var(--color-tcgreen),
-    12px 12px 0px var(--color-tcgreen);
+.tcgreen-tbg {
+  background-color: rgba(17, 39, 0, 0.8);
 }
 
-.long-shadow-green-text {
-  text-shadow: 0px 0px 0px var(--color-tcgreen),
-    0px 0px 0px var(--color-tcgreen),
-    1px 1px 0px var(--color-tcgreen),
-    2px 2px 0px var(--color-tcgreen),
-    3px 3px 0px var(--color-tcgreen),
-    4px 4px 0px var(--color-tcgreen),
-    6px 6px 0px var(--color-tcgreen),
-    8px 8px 0px var(--color-tcgreen),
-    10px 10px 0px var(--color-tcgreen),
-    12px 12px 0px var(--color-tcgreen);
+.tcteal-tbg {
+  background-color: rgba(0, 40, 40, 0.8);
 }
 
-.long-shadow-dark-green-text {
-  text-shadow: 0px 0px 0px var(--color-tcgreen-dark),
-    0px 0px 0px var(--color-tcgreen-dark),
-    1px 1px 0px var(--color-tcgreen-dark),
-    2px 2px 0px var(--color-tcgreen-dark),
-    3px 3px 0px var(--color-tcgreen-dark),
-    4px 4px 0px var(--color-tcgreen-dark),
-    6px 6px 0px var(--color-tcgreen-dark),
-    8px 8px 0px var(--color-tcgreen-dark),
-    10px 10px 0px var(--color-tcgreen-dark),
-    12px 12px 0px var(--color-tcgreen-dark);
-}
 
-.short-shadow-teal-dark:hover {
-  box-shadow: 0px 0px 0px var(--color-tcteal-dark),
-    0px 0px 0px var(--color-tcteal-dark),
-    1px 1px 0px var(--color-tcteal-dark),
-    2px 2px 0px var(--color-tcteal-dark),
-    3px 3px 0px var(--color-tcteal-dark),
-    4px 4px 0px var(--color-tcteal-dark),
-    6px 6px 0px var(--color-tcteal-dark);
-}
 
-.short-shadow-green-dark:hover {
-  box-shadow: 0px 0px 0px var(--color-tcgreen-dark),
-    0px 0px 0px var(--color-tcgreen-dark),
-    1px 1px 0px var(--color-tcgreen-dark),
-    2px 2px 0px var(--color-tcgreen-dark),
-    3px 3px 0px var(--color-tcgreen-dark),
-    4px 4px 0px var(--color-tcgreen-dark),
-    6px 6px 0px var(--color-tcgreen-dark);
-}
 
-.shadow-green-dark {
-  box-shadow: 0px 0px 0px var(--color-tcgreen-dark),
-    0px 0px 0px var(--color-tcgreen-dark),
-    1px 1px 0px var(--color-tcgreen-dark),
-    2px 2px 0px var(--color-tcgreen-dark),
-    3px 3px 0px var(--color-tcgreen-dark),
-    4px 4px 0px var(--color-tcgreen-dark),
-    6px 6px 0px var(--color-tcgreen-dark);
-}
-
-.long-shadow-teal {
-  box-shadow: 0px 0px 0px var(--color-tcteal),
-    0px 0px 0px var(--color-tcteal),
-    1px 1px 0px var(--color-tcteal),
-    2px 2px 0px var(--color-tcteal),
-    3px 3px 0px var(--color-tcteal),
-    4px 4px 0px var(--color-tcteal),
-    6px 6px 0px var(--color-tcteal),
-    8px 8px 0px var(--color-tcteal),
-    10px 10px 0px var(--color-tcteal),
-    12px 12px 0px var(--color-tcteal);
-}
-
-.long-shadow-green-dark {
-  box-shadow: 0px 0px 0px var(--color-tcgreen-dark),
-    0px 0px 0px var(--color-tcgreen-dark),
-    1px 1px 0px var(--color-tcgreen-dark),
-    2px 2px 0px var(--color-tcgreen-dark),
-    3px 3px 0px var(--color-tcgreen-dark),
-    4px 4px 0px var(--color-tcgreen-dark),
-    6px 6px 0px var(--color-tcgreen-dark),
-    8px 8px 0px var(--color-tcgreen-dark),
-    10px 10px 0px var(--color-tcgreen-dark),
-    11px 11px 0px var(--color-tcgreen-dark),
-    12px 12px 0px var(--color-tcgreen-dark),
-    13px 13px 0px var(--color-tcgreen-dark),
-    14px 14px 0px var(--color-tcgreen-dark),
-    15px 15px 0px var(--color-tcgreen-dark),
-    16px 16px 0px var(--color-tcgreen-dark);
-}
-
-.long-shadow-teal-dark {
-  box-shadow: 0px 0px 0px var(--color-tcteal-dark),
-    0px 0px 0px var(--color-tcteal-dark),
-    1px 1px 0px var(--color-tcteal-dark),
-    2px 2px 0px var(--color-tcteal-dark),
-    3px 3px 0px var(--color-tcteal-dark),
-    4px 4px 0px var(--color-tcteal-dark),
-    6px 6px 0px var(--color-tcteal-dark),
-    8px 8px 0px var(--color-tcteal-dark),
-    10px 10px 0px var(--color-tcteal-dark),
-    11px 11px 0px var(--color-tcteal-dark),
-    12px 12px 0px var(--color-tcteal-dark),
-    13px 13px 0px var(--color-tcteal-dark),
-    14px 14px 0px var(--color-tcteal-dark),
-    15px 15px 0px var(--color-tcteal-dark),
-    16px 16px 0px var(--color-tcteal-dark);
-}
-
-.gradient-background {
-  background: linear-gradient(270deg, #112700, #71bf2f, #d3ffba, #defffe, #1ebdbd, #002828);
-  background-size: 1200% 1200% !important;
-  animation: gradient-animation 60s ease infinite;
-  background-repeat: no-repeat;
-  background-attachment: fixed;
-}
 
 @keyframes gradient-animation {
   0% {

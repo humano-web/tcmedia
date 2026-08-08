@@ -2,17 +2,19 @@ import type { Metadata } from "next";
 import { Montserrat, Montserrat_Alternates, Geist_Mono } from "next/font/google";
 import Header from "@/components/header";
 import "./globals.css";
+import Footer from "@/components/footer";
+import Sponsors from "@/components/sponsors";
 
-  const montserrat = Montserrat({
-    variable: "--font-montserrat",
-    subsets: ["latin"],
-  });
+const montserrat = Montserrat({
+  variable: "--font-montserrat",
+  subsets: ["latin"],
+});
 
-  const montserratAlternates = Montserrat_Alternates({
-    variable: "--font-montserrat-alternates",
-    weight: ["900"],
-    subsets: ["latin"],
-  });
+const montserratAlternates = Montserrat_Alternates({
+  variable: "--font-montserrat-alternates",
+  weight: ["900"],
+  subsets: ["latin"],
+});
 
 const geistMono = Geist_Mono({
   variable: "--font-geist-mono",
@@ -65,11 +67,17 @@ export default function RootLayout({
   return (
     <html
       lang="en"
+      suppressHydrationWarning
       className={`${montserrat.variable} ${geistMono.variable} ${montserratAlternates.variable} antialiased`}
     >
-      <body className="flex flex-col gradient-background">
-        <Header />
-        {children}
+      <body
+        suppressHydrationWarning
+        className="2xl:flex 2xl:flex-col gradient-background font-['Montserrat']"
+      >
+        <main className="w-full h-screen overflow-y-scroll overflow-x-hidden relative 2xl:inline-flex 2xl:flex-col justify-start items-start snap-mandatory snap-y">
+          <Header />
+          {children}
+        </main>
       </body>
     </html>
   );
