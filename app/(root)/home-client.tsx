@@ -15,7 +15,10 @@ export default function Home() {
   return (
     <>
       {/* Donation hero section */}
-      <div className="w-full min-h-screen px-7 2xl:pt-52 pb-12 flex flex-col 2xl:inline-flex justify-start items-center gap-0 relative bg-center bg-[url('/6e18cc_a7b880eb0aab4ad0aee6bedf22d734de~mv2.avif')] bg-cover snap-start snap-always">
+      <div
+        className="w-full min-h-screen px-7 2xl:pt-52 pb-12 flex flex-col 2xl:inline-flex justify-start items-center gap-0 relative bg-center bg-cover snap-start snap-always"
+        style={{ backgroundImage: "url('/IMG_2539.webp')" }}
+      >
         <div className="absolute top-0 left-0 flex flex-col-reverse items-center justify-center h-full p-8 bg-tcgreen-dark/60 dark:bg-tcgreen-dark/80 2xl:flex-row">
           <motion.div
             className="items-center justify-center hidden h-full gap-2 2xl:w-1/4 2xl:flex 2xl:flex-col"
@@ -169,15 +172,15 @@ export default function Home() {
 
       {/* Practical media learning section */}
 
-      <HomeSection style="row" title="Practical Media Learning" desc="Media training benefits youth in Olympia in several important ways: Practicing Effective Communication, Confidence Building, Preparation and Practice for Real World Scenarios, Relationship Strengthening, Experience Handling Unexpected Situations" color="teal" main="classes.jpg" tplace="left" lposy="top" rposy="bottom" ltext={false} rtext={false} wowpos="bottomleft" lani="left" rani="right" wowText="Learn Today!" />
+      <HomeSection style="row" title="Practical Media Learning" desc="Media training benefits youth in Olympia in several important ways: Practicing Effective Communication, Confidence Building, Preparation and Practice for Real World Scenarios, Relationship Strengthening, Experience Handling Unexpected Situations" color="teal" main="IMG_5214.webp" tplace="left" lposy="top" rposy="bottom" ltext={false} rtext={false} wowpos="bottomleft" lani="left" rani="right" wowText="Learn Today!" />
 
       {/* Bring your ideas section */}
 
-      <HomeSection style="col" title="Bring Your Ideas To TCMedia!" desc="Whether you need studio space rental, video training, or professional editing, our team is here to help. We make the process easy, friendly, and budget-friendly so you can focus on creating. Fill out the form below to get started today!" color="green" main="/11062b_1c981f2b105f45f0b1af4c785a8fa074~mv2.jpg" tplace="left" lposy="top" rposy="bottom" ltext={true} rtext={false} wowpos="topright" lani="top" rani="bottom" wowText="Inquire Now!" />
+      <HomeSection style="col" title="Bring Your Ideas To US!" desc="Whether you need studio space rental, video training, or professional editing, our team is here to help. We make the process easy, friendly, and budget-friendly so you can focus on creating. Fill out the form below to get started today!" color="green" main="/bigfoot.webp" tplace="left" lposy="bottom" rposy="top" ltext={false} rtext={true} wowpos="topright" lani="top" rani="bottom" wowText="Inquire Now!" />
 
       {/* Volunteer callout section */}
 
-      <HomeSection style="row" title="Be a Volunteer!" desc="Whether you need studio space rental, video training, or professional editing, our team is here to help. We make the process easy, friendly, and budget-friendly so you can focus on creating. Fill out the form below to get started today!" color="teal" main="/Volunteer.jpg" fpos="top" tplace="left" lposy="center" rposy="top" lposx="center" rposx="left" ltext={true} rtext={false} wowpos="bottomright" lani="top" rani="bottom" wowText="We want you!" />
+      <HomeSection style="row" title="Be a Volunteer!" desc="Whether you need studio space rental, video training, or professional editing, our team is here to help. We make the process easy, friendly, and budget-friendly so you can focus on creating. Fill out the form below to get started today!" color="teal" main="/2017_-_Talk_Time_Day_1.webp" fpos="top" tplace="left" lposy="center" rposy="top" lposx="center" rposx="left" ltext={true} rtext={false} wowpos="bottomright" lani="top" rani="bottom" wowText="We want you!" />
 
       <Testimonial
         text="I can't wait to learn more and dedicate myself to the art of voiceover and performance with you all as a guide! You know what you're talking about and the TCMedia team sincerely wants to help me — that's like, the best combination ever!"
@@ -187,12 +190,12 @@ export default function Home() {
 
       {/* Facilities highlight section */}
 
-      <HomeSection style="col" title="Our Facilities!" desc="Our largest studio, perfect for video production, photography, and live broadcasts." color="green" main="/Controlroom.jpg"
+      <HomeSection style="col" title="Our Facilities!" desc="Our largest studio, perfect for video production, photography, and live broadcasts." color="green" main="/467844118_1022005279939292_5373027106376561908_n.webp"
         fpos="top" tplace="center" lposy="bottom" rposy="top" lposx="left" rposx="right" ltext={true} rtext={false} wowpos="bottomleft" lani="top" rani="bottom" wowText="Visit!" />
 
       {/* Membership promotion section */}
 
-      <HomeSection style="col" title="Be a Member!" desc="Gain exclusive access to our state-of-the-art production facilities, professional equipment, and hands-on training to bring your projects to life. Whether you're a seasoned creator or just starting out, TCMedia is here to support your media journey." color="teal" main="/Membership.jpg" tplace="left" lposy="center" rposy="top" lposx="left" rposx="left" ltext={true} rtext={false} wowpos="centerright" lani="left" rani="bottom" wowText="Join!" />
+      <HomeSection style="col" title="Be a Member!" desc="Gain exclusive access to our state-of-the-art production facilities, professional equipment, and hands-on training to bring your projects to life. Whether you're a seasoned creator or just starting out, TCMedia is here to support your media journey." color="teal" main="/Screenshot_2024-02-24_at_3_12_23_PM.webp" tplace="left" lposy="center" rposy="top" lposx="left" rposx="left" ltext={true} rtext={false} wowpos="centerright" lani="left" rani="bottom" wowText="Join!" />
 
       {/* Testimonial section */}
       <Testimonial

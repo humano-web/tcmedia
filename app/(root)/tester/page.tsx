@@ -8,7 +8,7 @@ const tester = ({ style = "row", title = "Bring Your Ideas To Life With TCMedia!
 
     return (
 
-        <div className={`w-full relative min-h-screen px-12 2xl:pt-52 pb-12 flex flex-col 2xl:inline-flex justify-start items-center bg-center bg-[url('/${main}')] bg-cover snap-start snap-always relative`}>
+        <div className={`w-full relative min-h-screen px-12 2xl:pt-52 pb-12 flex flex-col 2xl:inline-flex justify-start items-center bg-center bg-cover snap-start snap-always relative`} style={{ backgroundImage: `url("/${main.replace(/^\/+/, "")}")` }}>
             <div className={`absolute z-10 ${wowpos === "topleft" ? "left-40" : wowpos === "topright" ? "right-40" : wowpos === "bottomleft" ? "bottom-40 left-40" : wowpos === "bottomright" ? "bottom-40 right-40" : ""} origin-center `}>
                 {wowCircle("Inquire Now!", "green", false, 0)}
             </div>

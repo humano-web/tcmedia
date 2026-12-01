@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Montserrat, Montserrat_Alternates, Geist_Mono } from "next/font/google";
 import Header from "@/components/header";
+import PageTransition from "@/components/page-transition";
 import "./globals.css";
 import Footer from "@/components/footer";
 import Sponsors from "@/components/sponsors";
@@ -76,7 +77,7 @@ export default function RootLayout({
       >
         <main className="w-full h-screen overflow-y-scroll overflow-x-hidden relative 2xl:inline-flex 2xl:flex-col justify-start items-start snap-mandatory snap-y">
           <Header />
-          {children}
+          <PageTransition>{children}</PageTransition>
         </main>
       </body>
     </html>

@@ -3,59 +3,36 @@ import { motion } from "framer-motion";
 import Image from "next/image";
 import { useState } from "react";
 
-const Title = ({ name = "Default" }) => {
+const Title = ({ name = "Default", description = "" }) => {
   return (
     <>
-      <div className="2xl:flex items-center justify-center">
-        <div className="2xl:grid w-full max-w-screen-2xl 2xl:grid-cols-1 gap-4 px-4 pb-12 pt-28 text-tcgreen-dark 2xl:text-4xl 2xl:text-6xl 2xl:text-8xl 2xl:text-9xl font-extrabold -tracking-widest 2xl:grid-cols-2 2xl:grid-cols-3 sm:gap-6 lg:gap-8 sm:pb-16 sm:pt-40 lg:pb-20 lg:pt-50">
-          <motion.div
-            className="col-span-1 sm:col-span-2 h-28 sm:h-40 lg:h-50 rounded-full border-4 sm:border-6 lg:border-8 border-tcgreen-dark bg-tcgreen 2xl:flex items-center justify-start font-['Montserrat'] long-shadow-green-dark"
-            initial={{
-              opacity: 0,
-              x: 12,
-              y: 12,
-              boxShadow:
-                "0px 0px 0px var(--color-tcgreen-dark), 0px 0px 0px var(--color-tcgreen-dark), 0px 0px 0px var(--color-tcgreen-dark), 0px 0px 0px var(--color-tcgreen-dark), 0px 0px 0px var(--color-tcgreen-dark), 0px 0px 0px var(--color-tcgreen-dark), 0px 0px 0px var(--color-tcgreen-dark)",
-            }}
-            animate={{
-              opacity: 1,
-              x: 0,
-              y: 0,
-              boxShadow:
-                "0px 0px 0px var(--color-tcgreen-dark), 2px 2px 0px var(--color-tcgreen-dark), 4px 4px 0px var(--color-tcgreen-dark), 6px 6px 0px var(--color-tcgreen-dark), 8px 8px 0px var(--color-tcgreen-dark), 10px 10px 0px var(--color-tcgreen-dark), 12px 12px 0px var(--color-tcgreen-dark)",
-            }}
-            transition={{ duration: 0.5, ease: "easeInOut" }}
-          >
-            <div className="ps-4 sm:ps-6">{name}</div>
-          </motion.div>
-          <Image
-            src="https://picsum.photos/500/300"
-            alt={name}
-            width={500}
-            height={300}
-            className="h-40 sm:h-44 lg:h-50 w-full rounded-full border-4 sm:border-6 lg:border-8 border-tcgreen-dark bg-tcgreen-dark object-cover overflow-hidden long-shadow-green-dark"
-          />
-          <Image
-            src="https://picsum.photos/500/300"
-            alt={name}
-            width={500}
-            height={300}
-            className="h-40 sm:h-44 lg:h-50 w-full rounded-full border-4 sm:border-6 lg:border-8 border-tcgreen-dark bg-tcgreen-dark object-cover overflow-hidden long-shadow-green-dark"
-          />
-          <Image
-            src="https://picsum.photos/500/300"
-            alt={name}
-            width={500}
-            height={300}
-            className="h-40 sm:h-44 lg:h-50 w-full rounded-full border-4 sm:border-6 lg:border-8 border-tcgreen-dark bg-tcgreen-dark object-cover overflow-hidden long-shadow-green-dark"
-          />
-          <Image
-            src="https://picsum.photos/500/300"
-            alt={name}
-            width={500}
-            height={300}
-            className="h-40 sm:h-44 lg:h-50 w-full rounded-full border-4 sm:border-6 lg:border-8 border-tcgreen-dark bg-tcgreen-dark object-cover overflow-hidden long-shadow-green-dark"
-          />
+      <div className="w-full flex items-center justify-center">
+        <div className="min-h-screen snap-start snap-always gap-6 px-4 pb-12 pt-72 text-tcgreen-dark dark:text-tcgreen-light sm:pb-16 sm:pt-40 md:pt-50 grid-rows-4 md:grid-cols-2 lg:grid-cols-3 lg:pb-20 lg:pt-80 2xl:justify-center 2xl:items-center 2xl:gap-10 2xl:px-4 2xl:pb-12 2xl:pt-72 md:text-6xl xl:text-8xl 2xl:text-9xl 2xl:font-extrabold 2xl:-tracking-widest">
+          <h1 className="text-6xl md:text-9xl tracking-tighter font-black text-tcgreen-dark dark:text-tcgreen-light break-after-avoid flex">
+            {name.split("").map((letter, index) => (
+              <motion.span
+                key={index}
+                initial={{ opacity: 0, x: -20 }}
+                animate={{ opacity: 1, x: 0 }}
+                transition={{ delay: index * 0.05, duration: 0.5 }}
+                className="inline-block"
+              >
+                {letter}
+              </motion.span>
+            ))}
+          </h1>
+          <div className="text-tcgreen-dark md:col-start-3 md:col-end-4 dark:text-tcgreen-light text-lg md:text-2xl font-medium font-['Montserrat'] text-end leading-4 tracking-normal md:leading-6">
+          {description && (
+            <motion.h2
+            className="md:w-1/2 ms-auto md:ms-auto"
+            initial={{ opacity: 0, x: 50 }}
+            animate={{ opacity: 1, x: 0 }}
+            transition={{ delay: 0.5, duration: 0.5 }}
+            >
+              {description}
+            </motion.h2>
+          )}
+          </div>
         </div>
       </div>
     </>

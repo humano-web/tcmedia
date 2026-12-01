@@ -1,7 +1,7 @@
 import Image from "next/image";
 import FootMenu from "./footMenu";
 import { FaFacebook, FaInstagram, FaTwitter, FaYoutube } from "react-icons/fa";
-import Link from "next/link";
+import Link from "@/components/link";
 
 const Footer = () => {
   const menuItems = [
@@ -16,7 +16,7 @@ const Footer = () => {
 
 
   return (
-    <footer className="flex flex-col w-full h-screen justify-center items-center relative snap-start snap-always 2xl:pt-60">
+    <footer id="site-footer" className="flex flex-col w-full h-screen justify-center items-center relative snap-start snap-always 2xl:pt-60">
       <div className="absolute top-0 w-full h-20 2xl:h-50 overflow-hidden">
         <svg viewBox="0 0 1000 200" preserveAspectRatio="none" className=" w-full h-full fill-tcgreen-light dark:fill-tcgreen-dark" >
           <path

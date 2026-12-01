@@ -1,6 +1,6 @@
 "use client";
 import { useState, useEffect } from "react";
-import Link from "next/link";
+import Link from "@/components/link";
 import Image from "next/image";
 import Logo from "./logo";
 import LogoMobile from "./logoMobile";
@@ -103,6 +103,7 @@ function Header() {
             height={64}
             className="block w-24 h-auto text-shadow-black dark:hidden"
             src="/tc_white.png"
+            preload
           />
           <span className="text-3xl font-bold font-['Montserrat'] text-white text-shadow-lg leading-6 tracking-tighter flex items-end text-shadow-black">
             TC<br />Media
