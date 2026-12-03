@@ -2,7 +2,7 @@
 import { motion } from "framer-motion";
 import wowCircle from "@/components/wowCircle";
 
-const tester = ({ style = "row", title = "Bring Your Ideas To Life With TCMedia!", desc = "Lorem ipsum dolor sit amet consectetur adipiscing elit. Consectetur adipiscing elit quisque faucibus ex sapien vitae. Ex sapien vitae pellentesque sem placerat in id. Placerat in id cursus mi pretium tellus duis. Pretium tellus duis convallis tempus leo eu aenean.", color = "green", main = "6e18cc_a7b880eb0aab4ad0aee6bedf22d734de~mv2.avif", tplace = "right", lpos = "center", rpos = "center", ltext = false, rtext = false, wowpos = "topleft", lani = "top", rani = "bottom" }) => {
+const Tester = ({ style = "row", title = "Bring Your Ideas To Life With TCMedia!", desc = "Lorem ipsum dolor sit amet consectetur adipiscing elit. Consectetur adipiscing elit quisque faucibus ex sapien vitae. Ex sapien vitae pellentesque sem placerat in id. Placerat in id cursus mi pretium tellus duis. Pretium tellus duis convallis tempus leo eu aenean.", color = "green", main = "6e18cc_a7b880eb0aab4ad0aee6bedf22d734de~mv2.avif", tplace = "right", lpos = "center", rpos = "center", ltext = false, rtext = false, wowpos = "topleft", lani = "top", rani = "bottom" }) => {
 
 
 
@@ -52,4 +52,6 @@ const tester = ({ style = "row", title = "Bring Your Ideas To Life With TCMedia!
     );
 }
 
-export default tester;
+export default function TesterPage() {
+    return <Tester />;
+}
